@@ -16,6 +16,7 @@ use Innmind\Immutable\Sequence;
 final class InternalFunctionCall implements CallFrame
 {
     private FunctionName $functionName;
+    /** @var Sequence<mixed> */
     private Sequence $arguments;
 
     /**

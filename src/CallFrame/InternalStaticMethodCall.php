@@ -18,6 +18,7 @@ final class InternalStaticMethodCall implements CallFrame
 {
     private ClassName $class;
     private Method $method;
+    /** @var Sequence<mixed> */
     private Sequence $arguments;
 
     /**

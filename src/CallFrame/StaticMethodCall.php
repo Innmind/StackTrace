@@ -20,6 +20,7 @@ final class StaticMethodCall implements UserLand
     private Method $method;
     private Url $file;
     private Line $line;
+    /** @var Sequence<mixed> */
     private Sequence $arguments;
 
     /**

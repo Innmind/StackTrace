@@ -303,7 +303,7 @@ final class Render
 
     private function hashThrowable(Throwable $e): string
     {
-        return \spl_object_hash($e);
+        return (string) \spl_object_id($e);
     }
 
     private function hashFrame(CallFrame $frame): string
@@ -328,6 +328,7 @@ final class Render
             return Node\Name::of('exception_'.$this->hashThrowable($reference));
         }
 
+        /** @psalm-suppress WeakHash */
         return Node\Name::of('call_frame_'.\md5($this->hashFrame($reference)));
     }
 
