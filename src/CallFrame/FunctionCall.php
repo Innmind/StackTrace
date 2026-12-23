@@ -18,6 +18,7 @@ final class FunctionCall implements UserLand
     private FunctionName $functionName;
     private Url $file;
     private Line $line;
+    /** @var Sequence<mixed> */
     private Sequence $arguments;
 
     /**
